@@ -1,0 +1,8 @@
+Place your exported Spline file in this folder with the exact name:
+
+scene.splinecode
+
+Expected final path:
+public/spline/scene.splinecode
+
+When the file exists, the app loads it locally first to reduce startup delay.

@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: #000;
+  font-family: Inter, "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(203, 166, 75, 0.55) rgba(0, 0, 0, 0.12);
+}
+
+/* Keep scroll functional but visually discreet and premium. */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.12);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, rgba(203, 166, 75, 0.7), rgba(120, 93, 35, 0.7));
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, rgba(203, 166, 75, 0.9), rgba(120, 93, 35, 0.9));
+}
+
+@keyframes luxButtonPulse {
+  0%,
+  100% {
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  }
+  50% {
+    box-shadow: 0 10px 34px rgba(0, 0, 0, 0.14);
+  }
+}
+
+@keyframes luxButtonSheen {
+  0% {
+    transform: translateX(-140%);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.5;
+  }
+  60% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateX(420%);
+    opacity: 0;
+  }
+}
+
+.lux-nav-btn {
+  animation: luxButtonPulse 2.8s ease-in-out infinite;
+}
+
+.lux-nav-btn__sheen {
+  animation: luxButtonSheen 3.4s ease-in-out infinite;
+}
+
+.lux-spline-viewer::part(logo),
+.lux-spline-viewer::part(watermark) {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+}

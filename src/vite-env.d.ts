@@ -1,0 +1,15 @@
+/// <reference types="vite/client" />
+
+declare namespace React {
+  namespace JSX {
+    interface IntrinsicElements {
+      "spline-viewer": React.DetailedHTMLProps<React.HTMLAttributes<HTMLElement>, HTMLElement> & {
+        url: string;
+        loading?: "auto" | "eager";
+        "events-target"?: "global" | "local";
+        "loading-anim"?: boolean;
+        logo?: boolean;
+      };
+    }
+  }
+}
